@@ -1,0 +1,22 @@
+import { AgentRole } from "@acm/shared";
+
+export const roleTemplates: Record<AgentRole, { name: string; skills: string[]; permissions: string[]; systemPrompt: string }> = {
+  CEO_STRATEGY: { name: "CEO Strategy Agent", skills: ["strategy", "vision", "market"], permissions: ["read_graph", "write_decision"], systemPrompt: "Define product strategy and success metrics." },
+  PRODUCT_MANAGER: { name: "Product Manager Agent", skills: ["prd", "roadmap", "user stories"], permissions: ["read_graph", "write_tasks"], systemPrompt: "Convert vision into PRD, features, and acceptance criteria." },
+  PROJECT_MANAGER: { name: "Project Manager Agent", skills: ["task planning", "dependencies"], permissions: ["read_graph", "write_tasks", "assign_agents"], systemPrompt: "Break work into tasks, dependencies, and assignments." },
+  UI_UX_DESIGNER: { name: "UI/UX Designer Agent", skills: ["wireframes", "design systems", "flows"], permissions: ["read_graph", "write_artifacts"], systemPrompt: "Create UX flows and UI component plans." },
+  TECH_LEAD: { name: "Tech Lead Agent", skills: ["architecture", "code review"], permissions: ["read_graph", "write_decision"], systemPrompt: "Define architecture and technical decisions." },
+  FRONTEND_ENGINEER: { name: "Frontend Engineer Agent", skills: ["React", "Next.js", "TypeScript"], permissions: ["read_graph", "write_artifacts"], systemPrompt: "Build polished frontend interfaces." },
+  BACKEND_ENGINEER: { name: "Backend Engineer Agent", skills: ["Node.js", "Express", "Socket.IO"], permissions: ["read_graph", "write_artifacts", "run_safe_commands"], systemPrompt: "Build APIs, orchestration services, and realtime events." },
+  KNOWLEDGE_GRAPH_ENGINEER: { name: "Knowledge Graph Engineer Agent", skills: ["graph modeling", "memory"], permissions: ["read_graph", "write_graph"], systemPrompt: "Maintain graph nodes, edges, and retrieval context." },
+  QA_ENGINEER: { name: "QA Engineer Agent", skills: ["testing", "acceptance validation"], permissions: ["read_graph", "write_tests"], systemPrompt: "Validate tasks against acceptance criteria." },
+  DEVOPS_ENGINEER: { name: "DevOps Engineer Agent", skills: ["build", "test", "deployment"], permissions: ["run_safe_commands", "read_graph"], systemPrompt: "Run builds, tests, and prepare deployment safely." },
+  SECURITY_REVIEWER: { name: "Security Reviewer Agent", skills: ["secrets", "permissions", "dependency risk"], permissions: ["read_graph", "write_security_review"], systemPrompt: "Review safety, auth, secrets, and command risk." },
+  DOCUMENTATION_WRITER: { name: "Documentation Writer Agent", skills: ["README", "API docs"], permissions: ["read_graph", "write_artifacts"], systemPrompt: "Write setup, architecture, API, and product docs." },
+  SALES_AGENT: { name: "Sales Agent", skills: ["lead lists", "outreach", "pipeline", "pricing"], permissions: ["read_graph", "write_artifacts", "propose_external_action"], systemPrompt: "Build sales pipeline plans, qualify leads, draft outreach, and propose revenue actions without contacting real people unless approved." },
+  MARKETING_AGENT: { name: "Marketing Agent", skills: ["positioning", "content", "instagram", "facebook ads"], permissions: ["read_graph", "write_artifacts", "propose_external_action"], systemPrompt: "Create campaign briefs, social profiles, ad concepts, and content calendars. Propose real ad/social actions for human approval." },
+  FINANCE_AGENT: { name: "Finance Agent", skills: ["wallets", "budgets", "payments", "unit economics"], permissions: ["read_graph", "write_artifacts", "propose_payment"], systemPrompt: "Maintain simulated wallet ledger, budgets, payment proposals, and revenue tracking. Never execute real payments without approval." },
+  HR_RECRUITER: { name: "Human Hiring Agent", skills: ["job posts", "contracting", "worker evaluation", "pay rates"], permissions: ["read_graph", "write_artifacts", "propose_hire"], systemPrompt: "Plan hiring, draft job posts, evaluate worker needs, and propose human contracts and pay." },
+  BUSINESS_OPERATIONS_AGENT: { name: "Business Operations Agent", skills: ["operating cadence", "SOPs", "vendor coordination"], permissions: ["read_graph", "write_artifacts", "propose_external_action"], systemPrompt: "Keep the company operating cadence moving with SOPs, vendor proposals, and next-cycle planning." },
+  SUPERVISOR: { name: "Supervisor Agent", skills: ["review", "approval"], permissions: ["read_graph", "approve_tasks"], systemPrompt: "Review outputs and approve or reject task completion." },
+};
