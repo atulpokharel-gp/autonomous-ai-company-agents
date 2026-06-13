@@ -11,17 +11,17 @@
   },
   "dependencies": {
     "@acm/shared": "*",
-    "cors": "latest",
-    "express": "latest",
-    "socket.io": "latest",
-    "uuid": "latest"
+    "cors": "*",
+    "express": "*",
+    "socket.io": "*",
+    "uuid": "*"
   },
   "devDependencies": {
-    "@types/cors": "latest",
-    "@types/express": "latest",
-    "@types/node": "latest",
-    "@types/uuid": "latest",
-    "tsx": "latest",
-    "typescript": "latest"
+    "@types/cors": "*",
+    "@types/express": "*",
+    "@types/node": "*",
+    "@types/uuid": "*",
+    "tsx": "^4.22.4",
+    "typescript": "*"
   }
 }
