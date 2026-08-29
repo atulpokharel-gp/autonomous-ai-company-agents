@@ -9,18 +9,18 @@
   },
   "dependencies": {
     "@acm/shared": "*",
-    "@xyflow/react": "latest",
-    "axios": "latest",
-    "lucide-react": "latest",
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "socket.io-client": "latest"
+    "@xyflow/react": "*",
+    "axios": "*",
+    "lucide-react": "*",
+    "next": "^16.3.0",
+    "react": "*",
+    "react-dom": "*",
+    "socket.io-client": "*"
   },
   "devDependencies": {
-    "@types/node": "latest",
-    "@types/react": "latest",
-    "@types/react-dom": "latest",
-    "typescript": "latest"
+    "@types/node": "*",
+    "@types/react": "*",
+    "@types/react-dom": "*",
+    "typescript": "*"
   }
 }
